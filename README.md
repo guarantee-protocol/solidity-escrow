@@ -10,8 +10,8 @@ Solidity implementation of the Guarantee Protocol escrow for EVM networks.
   <img src="https://img.shields.io/badge/Framework-Foundry-orange?style=flat-square" alt="Foundry" />
 </p>
 
-> **Status: experimental test MVP; unaudited. Do not use with funds you cannot afford to lose.**
-> No production deployment or independent security audit is confirmed by this repository.
+> **Status: experimental MVP; unaudited. Do not use with funds you cannot afford to lose.**
+> Policy v4 contracts are deployed on nine EVM mainnets. See the [deployment record](https://github.com/guarantee-protocol/guarantee-protocol/blob/main/docs/deployments.md); deployment is not an independent security audit or acceptance test.
 
 ## What it does
 
@@ -55,7 +55,7 @@ The tests cover agreement creation, authorization, deadlines, fees, settlement p
 | Foundry test suite | 52 passed, 0 failed in the latest local run (2026-12-06) |
 | Fuzz and invariant tests | Included and passed locally |
 | CI workflow | Not configured |
-| Public deployment | Not confirmed |
+| Public deployment | Nine mainnet contracts; addresses and transactions in the [deployment record](https://github.com/guarantee-protocol/guarantee-protocol/blob/main/docs/deployments.md) |
 | On-chain source verification | Not confirmed |
 | Independent security audit | Not performed |
 | Formal verification | Not performed |
@@ -68,7 +68,7 @@ Run the test suite locally with `forge test --summary`. Passing tests do not gua
 - `script/Faucet.s.sol` mints test tokens on local Anvil or Sepolia.
 - `script/DeployProduction.s.sol` checks the chain ID and configured token against the addresses in `script/UsdcAddresses.sol` before deployment.
 
-These scripts do not mean that a production deployment has taken place or been accepted. Do not broadcast a deployment without independently reviewing the contract, configuration, token addresses, and risks. Use an encrypted Foundry account or hardware wallet; never put private keys or RPC credentials in source control.
+The presence of scripts alone does not prove deployment. The nine recorded policy v4 deployments have successful receipts and live code, but have not been independently audited or accepted as safe for real funds. Do not broadcast another deployment without independently reviewing the contract, configuration, token addresses, and risks. Use an encrypted Foundry account or hardware wallet; never put private keys or RPC credentials in source control.
 
 ## Project layout
 
