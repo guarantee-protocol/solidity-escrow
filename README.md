@@ -2,6 +2,14 @@
 
 Solidity implementation of the Guarantee Protocol escrow for EVM networks.
 
+<p align="center">
+  <a href="https://github.com/guarantee-protocol/solidity-escrow">
+    <img src="https://img.shields.io/badge/Source-Public-success?style=flat-square" alt="Public source" />
+  </a>
+  <img src="https://img.shields.io/badge/Solidity-0.8.28-blue?style=flat-square" alt="Solidity 0.8.28" />
+  <img src="https://img.shields.io/badge/Framework-Foundry-orange?style=flat-square" alt="Foundry" />
+</p>
+
 > **Status: experimental test MVP; unaudited. Do not use with funds you cannot afford to lose.**
 > No production deployment or independent security audit is confirmed by this repository.
 
@@ -37,6 +45,22 @@ forge test -vv
 The tests cover agreement creation, authorization, deadlines, fees, settlement paths, withdrawals, fuzzed cases, and solvency invariants. Passing tests are not a security audit or proof of correctness.
 
 `MockUSDC` is a test token with a public faucet and has no monetary value. Do not use it as a production asset.
+
+## Verification status
+
+| Check | Status |
+|---|---|
+| Public Solidity source | Available |
+| Protocol documentation | Available |
+| Foundry test suite | 52 passed, 0 failed in the latest local run (2026-12-06) |
+| Fuzz and invariant tests | Included and passed locally |
+| CI workflow | Not configured |
+| Public deployment | Not confirmed |
+| On-chain source verification | Not confirmed |
+| Independent security audit | Not performed |
+| Formal verification | Not performed |
+
+Run the test suite locally with `forge test --summary`. Passing tests do not guarantee the absence of vulnerabilities and are not a substitute for an independent security audit.
 
 ## Deployment scripts
 
