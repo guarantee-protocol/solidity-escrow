@@ -1,0 +1,10 @@
+/out/
+/cache/
+/broadcast/
+/coverage/
+/coverage-reports/
+.env
+.env.*
+!.env.example
+*.abi
+*.bin
