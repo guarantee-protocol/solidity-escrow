@@ -3,9 +3,7 @@
 Solidity implementation of the Guarantee Protocol escrow for EVM networks.
 
 <p align="center">
-  <a href="https://github.com/guarantee-protocol/solidity-escrow">
-    <img src="https://img.shields.io/badge/Source-Public-success?style=flat-square" alt="Public source" />
-  </a>
+  <img src="https://img.shields.io/badge/Source-Public-success?style=flat-square" alt="Public source" />
   <img src="https://img.shields.io/badge/Solidity-0.8.28-blue?style=flat-square" alt="Solidity 0.8.28" />
   <img src="https://img.shields.io/badge/Framework-Foundry-orange?style=flat-square" alt="Foundry" />
 </p>
